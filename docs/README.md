@@ -39,26 +39,35 @@ mostrar algum resultado relevante do trabalho (até 10 linhas)._
    2.2. Nosso Produto <br />
    2.3. Personas <br />
 
-3. [Requisitos](3.requisitos.md#requisitos "Requisitos") <br />
-   3.1. Requisitos Funcionais <br />
-   3.2. Requisitos Não-Funcionais <br />
-   3.3. Restrições Arquiteturais <br />
-   3.4. Mecanismos Arquiteturais <br />
+3. [Modelo de Negócio](2.modelo_negocio.md#negocio "Modelo de Negócio") <br />
+   3.1. Cliente e pagador <br />
+   3.2. Proposta de valor <br />
+   3.3. Modelo de receita <br />
+   3.4. Viabilidade econômica inicial <br />
+   3.5. Aquisição de clientes <br />
+   3.6. Modelo de Negócio — Visão Resumida <br />
+   3.7. Síntese do negócio <br />
 
-4. [Modelagem](4.modelagem.md#modelagem "Modelagem e projeto arquitetural") <br />
-   4.1. Visão de Negócio <br />
-   4.2. Visão Lógica <br />
-   4.3. Modelo de dados (opcional) <br />
+4. [Requisitos](4.requisitos.md#requisitos "Requisitos") <br />
+   4.1. Requisitos Funcionais <br />
+   4.2. Requisitos Não-Funcionais <br />
+   4.3. Restrições Arquiteturais <br />
+   4.4. Mecanismos Arquiteturais <br />
 
-5. [Wireframes](5.wireframe.md#wireframes "Wireframes") <br />
+5. [Modelagem](5.modelagem.md#modelagem "Modelagem e projeto arquitetural") <br />
+   5.1. Visão de Negócio <br />
+   5.2. Visão Lógica <br />
+   5.3. Modelo de dados (opcional) <br />
 
-6. [Avaliação Heuristica](6.avaliacao_heuristica.md#solucao "Projeto da Solução") <br />
+6. [Wireframes](6.wireframe.md#wireframes "Wireframes") <br />
 
-7. [Solução](7.solucao.md#solucao "Projeto da Solução") <br />
+7. [Avaliação Heuristica](7.avaliacao_heuristica.md#solucao "Projeto da Solução") <br />
 
-8. [Avaliação Arquitetura](8.avaliacao_arquitetura.md#avaliacao "Avaliação da Arquitetura") <br />
-   8.1. Cenários <br />
-   8.2. Avaliação <br />
+8. [Solução](8.solucao.md#solucao "Projeto da Solução") <br />
+
+9. [Avaliação Arquitetura](9.avaliacao_arquitetura.md#avaliacao "Avaliação da Arquitetura") <br />
+   9.1. Cenários <br />
+   9.2. Avaliação <br />
 
 [Ferramentas](#ferramentas "Ferramentas")<br />
 
